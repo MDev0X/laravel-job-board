@@ -1,0 +1,12 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "wsl.exe",
+            "args": [
+                "/home/medo/.config/herd-lite/bin/php",
+                "/home/medo/job-board1/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
